@@ -34,7 +34,7 @@ contract IAUInflation is Test {
     address payable wstETH;
 
     function setUp() public {
-        vm.createSelectFork("RPC_URL);
+        vm.createSelectFork("RPC_URL");
 
         tAsset = IERC4626(vault.getTAsset());
         iau    = IERC20(tAsset.asset());
