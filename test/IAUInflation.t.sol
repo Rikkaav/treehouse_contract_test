@@ -34,7 +34,7 @@ contract IAUInflation is Test {
     address payable wstETH;
 
     function setUp() public {
-        vm.createSelectFork("https://eth-mainnet.g.alchemy.com/v2/qhHit9Ic7oNotc78jpTX7D9avK9yn-tw");
+        vm.createSelectFork("RPC_URL);
 
         tAsset = IERC4626(vault.getTAsset());
         iau    = IERC20(tAsset.asset());
@@ -65,7 +65,7 @@ contract IAUInflation is Test {
         uint256 ts_before = tAsset.totalSupply();
 
         console.log("--- Before ---");
-        
+
         _logState(sp_before, ta_before, ts_before);
         uint256 injected = 100 ether;
         _setIAUBalance(REDEMPTION_V2, injected);
